@@ -4,6 +4,7 @@
 
 Bash
 pip install torch transformers datasets pyvi demoji wordcloud deep-translator accelerate gradio sklearn matplotlib seaborn
+
 2. Huấn luyện mô hình (Training)
 Mở file notebooks/NLP_VSMEC_Final.ipynb (Khuyến nghị chạy trên Google Colab với GPU).
 
